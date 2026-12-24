@@ -1,19 +1,16 @@
-# AI Integrated Savings
+<h1 align="center">AI Integrated Savings</h1>
 
-This project is a demo frontend for a savings tool built to help users reduce unnecessary expenses and learn more about AI-driven financial insights. It was originally designed as part of a hackathon and continues to be improved as a standalone project. The site contains multiple informational pages that help users learn how AI can be used to evaluate subscriptions, track spending, and recommend savings strategies.
+<p align="center">A subscription tracker that shows where the money goes. Built at a hackathon.</p>
 
-The goal was to build a professional, multi-page site that shares a unified brand across all pages using a shared navigation bar and consistent design system. This project showcases skills in frontend development (HTML, CSS, JS) and basic Flask backend setup.
+<p align="center">
+  <a href="https://thespaceblade.github.io/AI-Integrated-Savings/"><b>Open the demo</b></a>
+</p>
 
----
+<a href="https://thespaceblade.github.io/AI-Integrated-Savings/"><img src=".github/images/home.jpg" width="100%" alt="AI Integrated Savings"></a>
 
-## 🌐 Live Demo
+A demo frontend for a savings tool that helps people cut unnecessary expenses. Press **Load Sample Data** to see it filled in.
 
-Explore the project live on GitHub Pages:  
-🔗 [https://thespaceblade.github.io/AI-Integrated-Savings/](https://thespaceblade.github.io/AI-Integrated-Savings/)
-
----
-
-## 📄 Available Pages
+## Available Pages
 
 - [Home](https://thespaceblade.github.io/AI-Integrated-Savings/index.html)
 - [About Us](https://thespaceblade.github.io/AI-Integrated-Savings/About-Us.html)
@@ -24,7 +21,7 @@ Each page features a consistent layout and branding system via the shared naviga
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 AI-Integrated-Savings/
@@ -51,7 +48,7 @@ AI-Integrated-Savings/
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **HTML5 & CSS3** – Core structure and responsive design
 - **JavaScript** – Interactive behaviors and dynamic page elements
@@ -60,7 +57,7 @@ AI-Integrated-Savings/
 
 ---
 
-## ⚙️ How to Run Locally
+## How to Run Locally
 
 1. **Clone the Repository**:
    ```bash
@@ -93,7 +90,7 @@ AI-Integrated-Savings/
 
 ---
 
-## 🐞 Known Issues & Future Improvements
+## Known Issues & Future Improvements
 
 - [ ] **Fix page routing on GitHub Pages** — navigation bar may not work as expected due to relative paths
 - [ ] **Unify CSS files** — consolidate repeated styles into a shared stylesheet
@@ -106,13 +103,13 @@ AI-Integrated-Savings/
 
 ---
 
-## 🤝 Contributions
+## Contributions
 
 Feel free to fork the repo and submit pull requests with ideas, improvements, or new features.
 
 ---
 
-## ❗ Notes
+## Notes
 
 - This repo no longer references any branded content or partnerships from previous versions.
 - Future plans include converting this into a full-stack project with backend integration for real-time financial recommendations.
