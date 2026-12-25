@@ -1,4 +1,10 @@
-<h1 align="center">AI Integrated Savings</h1>
+<a href="https://thespaceblade.github.io/AI-Integrated-Savings/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset=".github/images/cover.jpg">
+    <source type="image/avif" srcset=".github/images/cover.avif">
+    <img src=".github/images/cover.webp" width="100%" alt="AI Integrated Savings: shows where your subscription money goes">
+  </picture>
+</a>
 
 <p align="center">A subscription tracker that shows where the money goes. Built at a hackathon.</p>
 
